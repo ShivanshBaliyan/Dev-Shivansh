@@ -70,9 +70,12 @@ const ProfileCard = () => {
                     <a data-cursor="2" href="https://www.instagram.com/theshivanshbaliyan" target="_blank" rel="noopener noreferrer">
                         <img src="/iconssvg/insta.svg" alt="instagram" />
                     </a>
-                    <a data-cursor="2" href="https://drive.google.com/file/d/1i5UcP7h3-bnli9ujBI4mDytTzaFUnRnq/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                    <a data-cursor="2" href="https://drive.google.com/file/d/1Hc2oFQv4dEPOq2ryjThN_s3AZKy1ejHL/view?usp=sharing" target="_blank" rel="noopener noreferrer">
                         <img src="/iconssvg/download.svg" alt="download" />
                     </a>
+                    {/* <a data-cursor="2" href="https://drive.google.com/drive/folders/1ys38bKzxKD9LLqlDrdRL-0TyGtXOTPTw?usp=sharing" target="_blank" rel="noopener noreferrer">
+                        <img src="/iconssvg/download.svg" alt="download" />
+                    </a> */}
                 </div>
             </div>
         </div>
