@@ -1,0 +1,173 @@
+[
+    {
+        "id": "100",
+        "title": "Nexus",
+        "desc": "Nexus is a full-stack social discussion platform inspired by Reddit, built with React, FastAPI, PostgreSQL, and AWS S3. It enables users to create and join communities, publish posts, upload images, participate in nested discussions, and interact through voting. The project implements JWT authentication, REST APIs, relational database design, cloud-based media storage, responsive UI, and production deployment, providing end-to-end experience in building and deploying a scalable web application.",
+        "link": "https://nexus-amber-ten-36.vercel.app/",
+        "gitrepo": "https://github.com/ShivanshBaliyan/Nexus",
+        "skills": [
+            "ReactJS",
+            "FastAPI",
+            "Python",
+            "JavaScript",
+            "REST APIs",
+            "AWS S3",
+            "PostgreSQL",
+            "SQLAlchemy",
+            "HTML",
+            "Tailwind CSS"
+        ],
+        "image1": "/details/images/projects/nexus/1.png",
+        "image2": "/details/images/projects/nexus/2.png",
+        "image3": "/details/images/projects/nexus/3.png",
+        "image4": "/details/images/projects/nexus/4.png"
+    },
+    {
+        "id": "101",
+        "title": "WebChat",
+        "desc": "WebChat is a real-time multi-user messaging platform built with FastAPI, Python, and WebSockets. It enables users to communicate instantly through persistent WebSocket connections, with username support and a responsive interface. The project demonstrates real-time communication, backend development, and event-driven application workflows.",
+        "link": "https://webchat-l64g.onrender.com/",
+        "gitrepo": "https://github.com/ShivanshBaliyan/WebChat",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "WebSockets",
+            "JavaScript",
+            "HTML5",
+            "CSS3",
+            "Real-Time Communication",
+            "REST APIs",
+            "Backend Development"
+        ],
+        "image1": "/details/images/projects/webchat/1.png",
+        "image2": "/details/images/projects/webchat/2.png",
+        "image3": "/details/images/projects/webchat/3.png",
+        "image4": "/details/images/projects/webchat/4.png"
+    },
+    {
+        "id": "102",
+        "title": "InfoFetch AI",
+        "desc": "InfoFetch AI is a cricket-focused AI assistant built with FastAPI and Streamlit, designed to provide users with cricket-related information through a conversational interface. The project demonstrates API-based backend development, interactive UI design, and AI-assisted information retrieval.",
+        "link": "https://webchat-l64g.onrender.com/",
+        "gitrepo": "https://github.com/ShivanshBaliyan/WebChat",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "Streamlit",
+            "REST APIs",
+            "AI Chatbot Development",
+            "API Integration",
+            "Backend Development"
+        ],
+        "image1": "/details/images/projects/infofetchAI/1.png",
+        "image2": "/details/images/projects/infofetchAI/2.png",
+        "image3": "/details/images/projects/infofetchAI/3.png",
+        "image4": "/details/images/projects/infofetchAI/4.png"
+    },
+    {
+        "id": "103",
+        "title": "Internal PDF Chatbot",
+        "desc": "Internal PDF Chatbot is an internal document-retrieval prototype developed during my DRDO internship to simplify information retrieval from large technical PDF documents. Users can upload a document and submit natural-language prompts to retrieve relevant information, reducing the need for repetitive manual searching. I contributed to the frontend components, backend APIs, and document-processing workflows.",
+        "skills": [
+            "Python",
+            "FastAPI",
+            "REST APIs",
+            "PDF Processing",
+            "Document Retrieval",
+            "Backend Development",
+            "Frontend Development",
+            "API Integration"
+        ],
+        "image1": "/details/images/projects/internalpdfchatbot/1.png",
+        "image2": "/details/images/projects/internalpdfchatbot/2.png",
+        "image3": "/details/images/projects/internalpdfchatbot/3.png",
+        "image4": "/details/images/projects/internalpdfchatbot/4.png"
+    },
+    {
+        "id": "105",
+        "title": "QuickTale",
+        "desc": "QuickTale is a full-stack story and blogging platform developed to provide users with a complete content publishing experience. The platform allows users to authenticate, create and manage stories or blog posts, and work with image-based content through a responsive interface. Built using the MERN stack, the project integrates React.js for the frontend, Node.js and Express.js for backend services, and MongoDB for data management. AWS S3 was integrated for efficient image storage and management, while Firebase Authentication handles user authentication and access control. The project provided hands-on experience in developing and integrating frontend, backend, database, authentication, and cloud-storage components into a complete web application.",
+        "link": "https://quicktale-psi.vercel.app/",
+        "gitrepo": "https://github.com/ShivanshBaliyan/QuickTale",
+        "skills": [
+            "ReactJS",
+            "NodeJS",
+            "ExpressJS",
+            "MongoDB",
+            "JavaScript",
+            "REST APIs",
+            "AWS S3",
+            "Firebase Authentication",
+            "HTML",
+            "CSS"
+        ],
+        "image1": "/details/images/projects/quicktale/1.png",
+        "image2": "/details/images/projects/quicktale/2.png",
+        "image3": "/details/images/projects/quicktale/3.png",
+        "image4": "/details/images/projects/quicktale/4.png"
+    },
+    {
+        "id": "200",
+        "title": "Geek Room ADGIPS",
+        "desc": "Founded and led Geek Room ADGIPS as President, building a student-driven technical community focused on coding, mentorship, and knowledge sharing. Organized coding events, technical workshops, and mentorship initiatives while fostering collaboration among students.",
+
+        "link": "https://www.instagram.com/geekroom_adgips",
+        "skills": [
+            "Leadership",
+            "Community Building",
+            "Event Management",
+            "Mentorship",
+            "Team Management",
+            "Technical Workshops",
+            "Communication",
+            "Public Speaking",
+            "Project Coordination"
+        ],
+        "image1": "/details/images/creative/geekroomadgips/1.png",
+        "image2": "/details/images/creative/geekroomadgips/2.png",
+        "image3": "/details/images/creative/geekroomadgips/3.png",
+        "image4": "/details/images/creative/geekroomadgips/4.png"
+    },
+    {
+        "id": "201",
+        "title": "Technorax Tech Fest",
+        "desc": "Served as Lead Organizer for Technorax Tech Fest, coordinating and executing three major technical events with large-scale student participation. Managed event planning, team coordination, and on-ground execution to ensure smooth delivery.",
+
+        "link": "https://www.instagram.com/geekroom_adgips",
+        "skills": [
+            "Event Management",
+            "Leadership",
+            "Team Coordination",
+            "Event Planning",
+            "Communication",
+            "Public Speaking",
+            "Project Coordination",
+            "Problem Solving"
+        ],
+        "image1": "/details/images/creative/technorax/1.png",
+        "image2": "/details/images/creative/technorax/2.png",
+        "image3": "/details/images/creative/technorax/3.png",
+        "image4": "/details/images/creative/technorax/4.png"
+    },
+    {
+        "id": "202",
+        "title": "Code Veda (24 hour Hackathon)",
+        "desc": "Served as Lead Organizer for Code Veda, a 24-hour hackathon with 7,000+ participants. Led event planning, coordination, and execution while managing teams and ensuring a smooth experience for participants and organizers.",
+
+        "link": "https://www.instagram.com/code_veda",
+        "skills": [
+            "Event Management",
+            "Leadership",
+            "Team Coordination",    
+            "Project Management",
+            "Event Planning",
+            "Communication",
+            "Problem Solving",
+            "Public Speaking"
+        ],
+        "image1": "/details/images/creative/codeveda/1.png",
+        "image2": "/details/images/creative/codeveda/2.png",
+        "image3": "/details/images/creative/codeveda/3.png",
+        "image4": "/details/images/creative/codeveda/4.png"
+    }
+]
